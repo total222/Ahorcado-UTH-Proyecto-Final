@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=FondoPanel
+comment1.params=
+comment1.target=FondoPanel()
+comment2.params=imagen
+comment2.target=void\ setImagenFondo(java.awt.Image)
+comment3.params=g
+comment3.target=void\ paintComponent(java.awt.Graphics)
+numComments=4
